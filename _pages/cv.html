@@ -36,8 +36,8 @@ redirect_from:
     <ul class="kb-timeline">
       {% for e in cv.experience %}
       <li class="kb-timeline__item">
-        <span class="kb-timeline__date">{% if e.date contains 'Spring' %}{{ e.date | split: ' ' | first }}{% else %}{{ e.date | append: "-01" | date: "%m/%Y" }}{% endif %}</span>
-        <div class="kb-timeline__body"><strong>{{ e.role }}</strong><br><span class="kb-muted">{{ e.organization }}{% if e.date contains 'Spring' %} (Spring){% endif %}</span></div>
+        <span class="kb-timeline__date">{% if e.date contains 'Spring' %}{{ e.date }}{% else %}{{ e.date | append: "-01" | date: "%m/%Y" }}{% endif %}</span>
+        <div class="kb-timeline__body"><strong>{{ e.role }}</strong><br><span class="kb-muted">{{ e.organization }}</span></div>
       </li>
       {% endfor %}
     </ul>
