@@ -621,7 +621,7 @@
     "counts": {
       "journal": 24,
       "conference": 91,
-      "patent": 1,
+      "patent": 2,
       "editorial": 3,
       "thesis": 4
     },
@@ -3081,6 +3081,24 @@
       }
     ],
     "patents": [
+      {
+        "id": "P2",
+        "type": "patent",
+        "number": 2,
+        "citation": "SMI. Bekkaye, K. Benabdeslem, R. Cazabet, B. Bernard, I. Louis-Rose. Dépôt de brevet avec Renault; Titre: « Procédé et système de fusion multimodale adaptative pour le diagnostic de véhicules électriques ». 2026.",
+        "title": "Procédé et système de fusion multimodale adaptative pour le diagnostic de véhicules électriques",
+        "inventors": [
+          "SMI. Bekkaye",
+          "K. Benabdeslem",
+          "R. Cazabet",
+          "B. Bernard",
+          "I. Louis-Rose"
+        ],
+        "kind": "Dépôt de brevet avec Renault",
+        "publication_number": "",
+        "year": 2026,
+        "links": []
+      },
       {
         "id": "P1",
         "type": "patent",
