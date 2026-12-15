@@ -133,7 +133,7 @@ phd:
   start_year: 2010
   end_year: 2013
 msc:
-- number: 41
+- number: 42
   name: Ahmed Amine Cherqui
   topic: Multimodal data processing for composite materials modeling
   start: 2027-03
@@ -143,11 +143,21 @@ msc:
   current_position: null
   start_year: 2027
   end_year: 2027
-- number: 40
+- number: 41
   name: Ilicia Benaoudia
   topic: Multimodal learning with missing modalities for electric car diagnosis
   start: 2027-03
   end: 2027-09
+  status: completed
+  co_supervisors: []
+  current_position: null
+  start_year: 2027
+  end_year: 2027
+- number: 40
+  name: Idil Mahamoud Guedi
+  topic: Deep learning-based prediction of antimalarial activity (IC50) from molecular structure
+  start: 2027-02
+  end: 2027-06
   status: completed
   co_supervisors: []
   current_position: null

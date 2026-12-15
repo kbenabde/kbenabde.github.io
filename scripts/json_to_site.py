@@ -87,7 +87,7 @@ def pub_front_matter(p, aliases):
             fm["link"] = "https://doi.org/" + p["doi"]
     elif p["type"] == "patent":
         fm["authors"] = p["inventors"]
-        fm["venue"] = f"{p['kind']} {p['publication_number']}"
+        fm["venue"] = " ".join(x for x in (p["kind"], p.get("publication_number")) if x)
         fm["venue_short"] = "Patent"
     elif p["type"] == "editorial":
         fm["authors"] = p["editors"]
