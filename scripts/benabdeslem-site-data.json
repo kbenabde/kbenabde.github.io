@@ -3918,6 +3918,16 @@
   },
   "projects": [
     {
+      "name": "MAGMA",
+      "program": "CIFRE",
+      "partner": "OCF",
+      "start_year": 2027,
+      "end_year": 2030,
+      "role": "Head",
+      "status": "current",
+      "source_text": "CIFRE MAGMA (OCF): 2027-2030 (Head)"
+    },
+    {
       "name": "CYBERG",
       "program": "FIL",
       "partner": "ERIC-LIRIS",
