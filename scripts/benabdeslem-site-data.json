@@ -3085,7 +3085,7 @@
         "id": "P2",
         "type": "patent",
         "number": 2,
-        "citation": "SMI. Bekkaye, K. Benabdeslem, R. Cazabet, B. Bernard, I. Louis-Rose. Dépôt de brevet avec Renault; Titre: « Procédé et système de fusion multimodale adaptative pour le diagnostic de véhicules électriques ». 2026.",
+        "citation": "SMI. Bekkaye, K. Benabdeslem, R. Cazabet, B. Bernard, I. Louis-Rose. Dépôt de brevet avec Renault, Numéro INPI de dépôt: FR2609568; Titre: « Procédé et système de fusion multimodale adaptative pour le diagnostic de véhicules électriques ». 2026.",
         "title": "Procédé et système de fusion multimodale adaptative pour le diagnostic de véhicules électriques",
         "inventors": [
           "SMI. Bekkaye",
@@ -3095,7 +3095,7 @@
           "I. Louis-Rose"
         ],
         "kind": "Dépôt de brevet avec Renault",
-        "publication_number": "",
+        "publication_number": "FR2609568",
         "year": 2026,
         "links": []
       },
