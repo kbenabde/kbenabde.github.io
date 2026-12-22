@@ -3407,6 +3407,17 @@
     ],
     "msc": [
       {
+        "number": 44,
+        "name": "Nouha Kambouz",
+        "topic": "Multi-resolution self-supervised foundation models for the early prediction of rare events in ECG",
+        "start": "2027-01",
+        "end": "2027-06",
+        "status": "ongoing",
+        "co_supervisors": [],
+        "current_position": null,
+        "source_text": "44) Nouha Kambouz. Multi-resolution self-supervised foundation models for the early prediction of rare events in ECG (01/2027-06/2027)"
+      },
+      {
         "number": 43,
         "name": "Ahmed Amine Cherqui",
         "topic": "Multimodal data processing for composite materials modeling",
