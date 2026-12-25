@@ -48,7 +48,7 @@ current:
   left: 76.0
   width: 16.0
 - name: BGR-IA
-  program: Mitacs
+  program: Mitacs-CA
   partner: null
   start_year: 2025
   end_year: 2027

@@ -3960,13 +3960,13 @@
     },
     {
       "name": "BGR-IA",
-      "program": "Mitacs",
+      "program": "Mitacs-CA",
       "partner": null,
       "start_year": 2025,
       "end_year": 2027,
       "role": "Co-Head",
       "status": "current",
-      "source_text": "Mitacs BGR-IA: 2025-2027 (Co-Head)"
+      "source_text": "Mitacs-CA BGR-IA: 2025-2027 (Co-Head)"
     },
     {
       "name": "KOGIA",
